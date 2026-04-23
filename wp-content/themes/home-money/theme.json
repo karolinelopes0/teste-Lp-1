@@ -1,0 +1,69 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 2,
+  "settings": {
+    "appearanceTools": true,
+    "layout": {
+      "contentSize": "768px",
+      "wideSize": "1200px"
+    },
+    "color": {
+      "palette": [
+        { "slug": "background", "color": "#0b1220", "name": "Fundo" },
+        { "slug": "surface",    "color": "#111a2e", "name": "Superfície" },
+        { "slug": "foreground", "color": "#e6f0ff", "name": "Texto" },
+        { "slug": "muted",      "color": "#8aa0c4", "name": "Texto Suave" },
+        { "slug": "primary",    "color": "#22c55e", "name": "Primário" },
+        { "slug": "primary-glow","color": "#38bdf8","name": "Primário Brilho" },
+        { "slug": "accent",     "color": "#f59e0b", "name": "Destaque" },
+        { "slug": "border",     "color": "#1f2a44", "name": "Borda" }
+      ],
+      "gradients": [
+        {
+          "slug": "primary",
+          "name": "Gradiente Primário",
+          "gradient": "linear-gradient(135deg, #22c55e 0%, #38bdf8 100%)"
+        }
+      ]
+    },
+    "typography": {
+      "fontFamilies": [
+        {
+          "fontFamily": "'Space Grotesk', system-ui, sans-serif",
+          "slug": "display",
+          "name": "Display"
+        },
+        {
+          "fontFamily": "'Inter', system-ui, sans-serif",
+          "slug": "body",
+          "name": "Body"
+        }
+      ],
+      "fontSizes": [
+        { "slug": "small",  "size": "0.875rem", "name": "Pequeno" },
+        { "slug": "medium", "size": "1rem",     "name": "Médio" },
+        { "slug": "large",  "size": "1.25rem",  "name": "Grande" },
+        { "slug": "xlarge", "size": "2rem",     "name": "Extra Grande" },
+        { "slug": "huge",   "size": "3rem",     "name": "Imenso" }
+      ]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "var(--wp--preset--color--background)",
+      "text": "var(--wp--preset--color--foreground)"
+    },
+    "typography": {
+      "fontFamily": "var(--wp--preset--font-family--body)",
+      "lineHeight": "1.6"
+    },
+    "elements": {
+      "h1": { "typography": { "fontFamily": "var(--wp--preset--font-family--display)", "fontWeight": "700" } },
+      "h2": { "typography": { "fontFamily": "var(--wp--preset--font-family--display)", "fontWeight": "700" } },
+      "h3": { "typography": { "fontFamily": "var(--wp--preset--font-family--display)", "fontWeight": "600" } },
+      "link": {
+        "color": { "text": "var(--wp--preset--color--primary-glow)" }
+      }
+    }
+  }
+}
